@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pythrigon"
+version = "0.1"
+description = "generating SVG documents with python"
+authors = [
+    {name = "Slicnake", email = "slicnake@gmail.com"}
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+py-modules = []
